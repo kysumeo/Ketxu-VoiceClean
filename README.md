@@ -13,6 +13,8 @@
 * **Hugging Face:** https://huggingface.co/VoVanPhuc/HarmoChrono
 * **Facebook:** https://www.facebook.com/VoVanPhucc/
 
+_Các bạn có thể thử trên chính webGPU của tác giả https://huggingface.co/spaces/VoVanPhuc/HarmoChrono-WebGPU_
+
 ---
 
 ## Tính năng chính
